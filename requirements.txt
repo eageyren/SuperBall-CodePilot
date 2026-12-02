@@ -1,0 +1,5 @@
+# -*- coding: utf-8 -*-
+# Android UI 自动化。ADB 需要另行安装 Android SDK Platform-Tools 并加入 PATH。
+uiautomator2>=3.0,<4.0
+# 仅用于模板匹配和截图视觉定位，不包含任何点击或输入功能。
+opencv-python-headless>=4.10,<5.0

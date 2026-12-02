@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.playwright-mcp/
+
+artifacts/*
+!artifacts/.gitkeep
+assets/templates/*
+!assets/templates/.gitkeep
+logs/*
+!logs/.gitkeep
+data/*
+!data/.gitkeep

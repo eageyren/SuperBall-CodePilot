@@ -1,0 +1,39 @@
+{
+  "adb_path": "",
+  "codes_file": "exchange_codes.txt",
+  "results_file": "data/results.csv",
+  "artifacts_dir": "artifacts",
+  "templates_dir": "assets/templates",
+  "logs_dir": "logs",
+  "automation": {
+    "locator_strategy": "visual_template",
+    "response_wait_seconds": 2,
+    "page_ready_timeout_seconds": 8,
+    "poll_interval_seconds": 0.5,
+    "max_consecutive_failed": 4,
+    "result_templates": {}
+  },
+  "visual": {
+    "default_threshold": 0.9,
+    "templates": {
+      "redeem_dialog": {
+        "file": "redeem_dialog.png",
+        "threshold": 0.9
+      }
+    },
+    "regions": {
+      "input_box": {
+        "anchor": "redeem_dialog",
+        "relative": [0.051, 0.406, 0.9, 0.12]
+      },
+      "redeem_button": {
+        "anchor": "redeem_dialog",
+        "relative": [0.571, 0.815, 0.206, 0.081]
+      },
+      "reinput_button": {
+        "anchor": "redeem_dialog",
+        "relative": [0.211, 0.815, 0.207, 0.081]
+      }
+    }
+  }
+}
