@@ -8,6 +8,7 @@ artifacts/*
 !artifacts/.gitkeep
 assets/templates/*
 !assets/templates/.gitkeep
+!assets/templates/redeem_dialog.png
 logs/*
 !logs/.gitkeep
 data/*
